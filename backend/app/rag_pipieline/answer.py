@@ -1,5 +1,5 @@
 from app.models import AnswerResponse, SourceReference
-from app.rag_pipieline.vector import VectorSearchResult
+from app.rag_pipieline.models import VectorSearchResult
 
 
 class AnswerGenerator:
